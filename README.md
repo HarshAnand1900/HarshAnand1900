@@ -4,7 +4,7 @@ Full-stack Web3 developer from India. I build smart contracts and the apps aroun
 
 ### 🏆 Highlights
 - **Winner, Zama Developer Program Mainnet Season 3** (Confidential Wrapper Registry bounty track) with [Vesper](https://github.com/HarshAnand1900/confidential-vesper-registry)
-- **Open source:** bounded self-reported seller speed in [Antseed](https://github.com/Antseed/antseed)'s adaptive routing: [PR #2254](https://github.com/Antseed/antseed/pull/2254)
+- **Open source:** fix merged into [Antseed](https://github.com/Antseed/antseed), a peer-to-peer AI inference network. Sellers could win traffic by overstating their own speed, so I capped how much those claims count in routing: [PR #2254](https://github.com/Antseed/antseed/pull/2254) (merged)
 
 ### 🛠 Projects
 | Project | What it is | Links |
